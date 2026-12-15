@@ -161,9 +161,6 @@ date,store,item,category,unit,price,phase,item_id
 
 Consecutive Mondays collected since 2026-07-06, and official weeks published (the streak is the story). Total price observations (14 x 3 x weeks, plus the 294 published pilot observations). This-week and cumulative cheapest-cart spread. Divergence from the BLS West region food-at-home CPI at each monthly release. Site visitors, repo stars and forks. Media and civic touchpoints. Other cities recruited.
 
-## Roadmap
-
-Overlay the BLS West region food-at-home series on the chart at each monthly release. Single-item deep dives when something moves (the egg index, the coffee index). One-paragraph Monday commentary as a free writing portfolio. Recruit one student in another city to fork it, the first student-run multi-city grocery price network. Semester-end working paper, *Weekly Hyperlocal Grocery Price Dynamics in Folsom, CA*, brought into the statistical economics course.
 
 ---
 
